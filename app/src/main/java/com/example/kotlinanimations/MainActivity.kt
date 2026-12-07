@@ -24,7 +24,7 @@ class MainActivity : AppCompatActivity() {
         val view = binding.root
         setContentView(view)
 
-        val textShader = LinearGradient(
+       /* val textShader = LinearGradient(
             0f, 0f,
             binding.text.paint.measureText(binding.text.toString()),
             binding.text.textSize,
@@ -33,7 +33,7 @@ class MainActivity : AppCompatActivity() {
             Shader.TileMode.CLAMP
         )
         binding.text.paint.shader = textShader
-        binding.text.invalidate()
+        binding.text.invalidate()*/
 
 /*        ValueAnimator.ofObject(
             GradientArgbEvaluator,
